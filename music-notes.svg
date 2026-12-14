@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500">
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e6f2ff"/><stop offset="1" stop-color="#eae4fb"/></linearGradient></defs>
+<rect width="600" height="500" fill="url(#b)"/><circle cx="300" cy="250" r="165" fill="#fff" opacity=".55"/>
+<g fill="none" stroke="#91afd4" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M250 130v190c0 40-75 55-75 10 0-30 45-45 75-30"/><path d="M250 130l135-30v190c0 40-75 55-75 10 0-30 45-45 75-30"/><path d="M250 165l135-30"/></g>
+<g fill="#a796d4"><text x="115" y="180" font-size="60">♪</text><text x="420" y="360" font-size="72">♫</text></g><g fill="#fff"><circle cx="145" cy="340" r="9"/><circle cx="460" cy="155" r="7"/><circle cx="380" cy="420" r="6"/></g>
+<text x="300" y="465" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" letter-spacing="4" fill="#718bad">MUSIC • JOY • EXPRESSION</text></svg>
